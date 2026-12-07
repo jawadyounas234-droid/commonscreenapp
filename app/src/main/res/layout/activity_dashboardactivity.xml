@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="20dp"
+    android:background="#EAF2FF">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dashboard"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#1565C0"
+        android:layout_marginTop="35dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome to your application"
+        android:textSize="16sp"
+        android:textColor="#555555"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="25dp"/>
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:alignmentMode="alignMargins"
+        android:useDefaultMargins="true">
+
+        <TextView
+            android:id="@+id/cardHome"
+            android:layout_width="145dp"
+            android:layout_height="125dp"
+            android:gravity="center"
+            android:text="🏠\nHome"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="#1565C0"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <TextView
+            android:id="@+id/cardCourses"
+            android:layout_width="145dp"
+            android:layout_height="125dp"
+            android:gravity="center"
+            android:text="📚\nCourses"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="#00897B"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <TextView
+            android:id="@+id/cardProfile"
+            android:layout_width="145dp"
+            android:layout_height="125dp"
+            android:gravity="center"
+            android:text="👤\nProfile"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="#7B1FA2"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <TextView
+            android:id="@+id/cardSettings"
+            android:layout_width="145dp"
+            android:layout_height="125dp"
+            android:gravity="center"
+            android:text="⚙️\nSettings"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="#EF6C00"
+            android:clickable="true"
+            android:focusable="true"/>
+
+    </GridLayout>
+
+    <Button
+        android:id="@+id/btnLogout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="LOGOUT"
+        android:layout_marginTop="30dp"
+        android:backgroundTint="#D32F2F"/>
+
+</LinearLayout>
