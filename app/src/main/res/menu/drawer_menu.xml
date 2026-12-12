@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/navHome"
+            android:title="Home"/>
+
+        <item
+            android:id="@+id/navCourses"
+            android:title="Courses"/>
+
+        <item
+            android:id="@+id/navProfile"
+            android:title="Profile"/>
+
+        <item
+            android:id="@+id/navSettings"
+            android:title="Settings"/>
+
+        <item
+            android:id="@+id/navNotifications"
+            android:title="Notifications"/>
+
+    </group>
+
+    <item
+        android:id="@+id/navLogout"
+        android:title="Logout"/>
+
+</menu>

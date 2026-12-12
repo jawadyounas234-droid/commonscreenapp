@@ -4,14 +4,12 @@
     android:layout_height="match_parent"
     android:background="#EAF2FF"
     android:fillViewport="true">
-
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
         android:gravity="center"
         android:padding="25dp">
-
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -20,7 +18,6 @@
             android:textStyle="bold"
             android:textColor="#1565C0"
             android:layout_marginBottom="10dp"/>
-
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -28,7 +25,6 @@
             android:textSize="16sp"
             android:textColor="#555555"
             android:layout_marginBottom="35dp"/>
-
         <EditText
             android:id="@+id/etEmail"
             android:layout_width="match_parent"
@@ -37,7 +33,6 @@
             android:inputType="textEmailAddress"
             android:padding="15dp"
             android:backgroundTint="#1565C0"/>
-
         <EditText
             android:id="@+id/etPassword"
             android:layout_width="match_parent"
@@ -47,7 +42,6 @@
             android:padding="15dp"
             android:layout_marginTop="15dp"
             android:backgroundTint="#1565C0"/>
-
         <Button
             android:id="@+id/btnLogin"
             android:layout_width="match_parent"
@@ -55,7 +49,6 @@
             android:text="LOGIN"
             android:layout_marginTop="25dp"
             android:backgroundTint="#1565C0"/>
-
         <Button
             android:id="@+id/btnRegister"
             android:layout_width="match_parent"
@@ -63,7 +56,6 @@
             android:text="REGISTER"
             android:layout_marginTop="10dp"
             android:backgroundTint="#455A64"/>
-
         <Button
             android:id="@+id/btnForgotPassword"
             android:layout_width="match_parent"
@@ -71,7 +63,5 @@
             android:text="FORGOT PASSWORD"
             android:layout_marginTop="10dp"
             android:backgroundTint="#455A64"/>
-
     </LinearLayout>
-
 </ScrollView>

@@ -12,10 +12,13 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.drawerlayout.widget.DrawerLayout;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.google.android.material.tabs.TabLayout;
+import com.google.android.material.appbar.MaterialToolbar;
+import com.google.android.material.navigation.NavigationView;
 
 import java.util.ArrayList;
 
@@ -25,11 +28,14 @@ public class DashboardActivity extends AppCompatActivity {
     Button btnLogout;
 
     RecyclerView recyclerViewApps;
-
     TabLayout tabLayout;
 
     AppAdapter appAdapter;
     ArrayList<item_app> appList;
+
+    DrawerLayout drawerLayout;
+    NavigationView navView;
+    MaterialToolbar toolbar;
 
     private int selectedPosition = -1;
 
@@ -47,8 +53,45 @@ public class DashboardActivity extends AppCompatActivity {
         btnLogout = findViewById(R.id.btnLogout);
 
         recyclerViewApps = findViewById(R.id.recyclerViewApps);
-
         tabLayout = findViewById(R.id.tabLayout);
+
+        // Navigation Drawer Views
+        drawerLayout = findViewById(R.id.drawerLayout);
+        navView = findViewById(R.id.navView);
+        toolbar = findViewById(R.id.toolbar);
+
+        // Open Navigation Drawer
+        toolbar.setNavigationOnClickListener(v -> {
+            drawerLayout.openDrawer(navView);
+        });
+
+        // Navigation Drawer Menu Clicks
+        navView.setNavigationItemSelectedListener(item -> {
+
+            int id = item.getItemId();
+
+            if (id == R.id.menuHome) {
+
+                selectTab(0);
+
+            } else if (id == R.id.menuProfile) {
+
+                selectTab(2);
+
+            } else if (id == R.id.menuAbout) {
+
+                Toast.makeText(this,
+                        "Android Common Screen App",
+                        Toast.LENGTH_LONG).show();
+
+            } else if (id == R.id.menuLogout) {
+
+                logout();
+            }
+
+            drawerLayout.closeDrawer(navView);
+            return true;
+        });
 
         // Initialize Data Source
         appList = new ArrayList<>();
@@ -148,12 +191,10 @@ public class DashboardActivity extends AppCompatActivity {
 
                     @Override
                     public void onTabUnselected(TabLayout.Tab tab) {
-                        // No action required
                     }
 
                     @Override
                     public void onTabReselected(TabLayout.Tab tab) {
-                        // No action required
                     }
                 });
     }
@@ -241,7 +282,6 @@ public class DashboardActivity extends AppCompatActivity {
         if (item.getItemId() == 102) {
 
             appList.remove(selectedPosition);
-
             appAdapter.notifyItemRemoved(selectedPosition);
 
             Toast.makeText(

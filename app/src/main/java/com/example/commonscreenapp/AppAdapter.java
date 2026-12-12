@@ -31,8 +31,7 @@ public class AppAdapter extends RecyclerView.Adapter<AppAdapter.AppViewHolder> {
                 .inflate(R.layout.item_app, parent, false);
 
         if (parent.getContext() instanceof Activity) {
-            ((Activity) parent.getContext())
-                    .registerForContextMenu(view);
+            ((Activity) parent.getContext()).registerForContextMenu(view);
         }
 
         return new AppViewHolder(view);
@@ -86,12 +85,17 @@ public class AppAdapter extends RecyclerView.Adapter<AppAdapter.AppViewHolder> {
 
                 } else if (selected.equals("Delete")) {
 
-                    appList.remove(currentPosition);
-                    notifyItemRemoved(currentPosition);
+                    int latestPosition = holder.getAdapterPosition();
 
-                    Toast.makeText(v.getContext(),
-                            "Item Deleted",
-                            Toast.LENGTH_SHORT).show();
+                    if (latestPosition != RecyclerView.NO_POSITION) {
+
+                        appList.remove(latestPosition);
+                        notifyItemRemoved(latestPosition);
+
+                        Toast.makeText(v.getContext(),
+                                "Item Deleted Successfully",
+                                Toast.LENGTH_SHORT).show();
+                    }
                 }
 
                 return true;
