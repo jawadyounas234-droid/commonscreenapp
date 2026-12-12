@@ -1,4 +1,4 @@
-
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">My Common Screens App</string>
 
@@ -27,10 +27,16 @@
 
     <!-- Dashboard -->
     <string name="dashboard">Dashboard</string>
+    <string name="welcome_to_application">Welcome to your application</string>
+    <string name="card_home">🏠\nHome</string>
+    <string name="card_courses">📚\nCourses</string>
+    <string name="card_profile">👤\nProfile</string>
+    <string name="card_settings">⚙️\nSettings</string>
+    <string name="application_features">Application Features</string>
     <string name="profile">Profile</string>
     <string name="home">Home</string>
     <string name="settings">Settings</string>
-    <string name="logout">Logout</string>
+    <string name="logout">LOGOUT</string>
 
     <!-- General -->
     <string name="submit">Submit</string>

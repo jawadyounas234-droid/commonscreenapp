@@ -8,34 +8,25 @@ import android.util.Patterns;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.Toast;
-
 import androidx.appcompat.app.AppCompatActivity;
-
 public class RegisterActivity extends AppCompatActivity {
-
     EditText etName, etRegEmail, etRegPassword, etConfirmPassword;
     Button btnCreateAccount, btnBackLogin;
-
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_registeractivity);
-
         etName = findViewById(R.id.etName);
         etRegEmail = findViewById(R.id.etRegEmail);
         etRegPassword = findViewById(R.id.etRegPassword);
         etConfirmPassword = findViewById(R.id.etConfirmPassword);
-
         btnCreateAccount = findViewById(R.id.btnCreateAccount);
         btnBackLogin = findViewById(R.id.btnBackLogin);
-
         btnCreateAccount.setOnClickListener(v -> {
-
             String name = etName.getText().toString().trim();
             String email = etRegEmail.getText().toString().trim();
             String password = etRegPassword.getText().toString();
             String confirm = etConfirmPassword.getText().toString();
-
             if (name.isEmpty() || email.isEmpty()
                     || password.isEmpty() || confirm.isEmpty()) {
 
